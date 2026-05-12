@@ -1,0 +1,58 @@
+.cell {
+   height: 30px;
+   width: 30px;
+  background-color: azure;
+   border: 1px solid black;
+  box-sizing: border-box;
+}
+
+.container {
+  height: 80vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  user-select: none;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+}
+
+
+body {
+  margin: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+}
+
+.play-pause-button {
+  position: static;
+  padding: 8px 14px;
+  border: 1px solid black;
+  border-radius: 6px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.stats-panel {
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  z-index: 10;
+  background-color: white;
+  border: 1px solid black;
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+.stats-panel p {
+  margin: 4px 0;
+}
